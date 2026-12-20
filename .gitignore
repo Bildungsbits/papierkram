@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+.cache/
+
+# Dokumenten-Speicher: NIEMALS mit committen (könnte echte Dokumente
+# enthalten). Test-PDFs erzeugt scripts/make_test_pdfs.py bei Bedarf neu.
+data/
